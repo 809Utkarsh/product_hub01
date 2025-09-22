@@ -1,4 +1,5 @@
-const BASE_URL = 'https://product-hub-backend.onrender.com/api/products';
+// const BASE_URL = 'https://product-hub-backend.onrender.com/api/products';
+const BASE_URL = import.meta.env.VITE_BACKEND_URL + '/api/products';
 
 export const ProductApi = {
   createProduct: async (data) => {
